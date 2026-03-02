@@ -1,0 +1,168 @@
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#f4f4f4;
+}
+header{
+  background:#000;
+  color:white;
+  padding:15px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:15px;
+  font-weight:bold;
+}
+nav a:hover {
+  color: #f1c40f;
+}
+.hero {
+  background: url('all.jpg') center/cover no-repeat;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+.hero h2 {
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+}
+.container {
+  padding: 30px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+.card img {
+  width: 100%;
+  border-radius: 5px;
+}
+footer {
+  background: #000;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+button {
+  background: #f1c40f;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-weight: bold;
+}
+button:hover{
+  background:#d4ac0d;
+}
+.story {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 50px 10%;
+  align-items: center;
+}
+
+.story-text {
+  flex: 1;
+}
+
+.story-img {
+  flex: 1;
+}
+
+.story-img img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 14px;
+}
+
+/* CORE VALUES */
+
+.pillars {
+  background: #fff;
+  padding: 50px 10%;
+  text-align: center;
+}
+
+.pillar-box {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 25px;
+}
+
+.pillar {
+  background: #f2f2f2;
+  padding: 25px;
+  border-radius: 14px;
+  transition: 0.3s;
+}
+
+.pillar:hover {
+  transform: translateY(-5px);
+}
+
+.pillar img {
+  width: 55px;
+  margin-bottom: 10px;
+}
+
+/* PROCESS */
+
+.process {
+  padding: 50px 10%;
+  text-align: center;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px,1fr));
+  gap: 20px;
+}
+
+.step {
+  background: #111;
+  color: white;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.step span {
+  font-size: 28px;
+  color: gold;
+} 
+.cta {
+  background: linear-gradient(120deg,#000,#333);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.cta a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 30px;
+  background: gold;
+  color: black;
+  text-decoration: none;
+  border-radius: 30px;
+}
